@@ -1,19 +1,19 @@
-###### Simple Moving Average (SMA) Strategy
+# Simple Moving Average (SMA) Strategy
 
 ## Overview
 The Simple Moving Average (SMA) Strategy is one of the most widely recognized technical analysis tools. This strategy utilizes two SMA indicators, one with a shorter period and another with a longer period, to generate trading signals based on crossovers.
 
 ## Implementation and Libraries Used
-# backtrader library
+### backtrader library
 Used to calculate two SMA indicators, a long and a short one based on short_period and long_period parameters, and a crossover indicator to signify when the two crossover. Also provides the engine for backtesting, which is called cerebro. The strategy is implemented in a backtrader strategy class. The engine performs the backtest on whatever yfinance library it is fed.
 
-# yfinance library
+### yfinance library
 Fetches data from a chosen stock at a chosen date range. Currently only used to provide day-to-day price movement, not intraday.
 
-# plotly library
+### plotly library
 Used to create the figure that visualizes the data. Separates it into three subplots. The data is transformed from what backtrader calculated to data that plotly can read. 
 
-# numpy
+### numpy
 Used for list/array conversions. 
 
 ## Parameters
@@ -47,4 +47,3 @@ While the SMA strategy provides a solid foundation for trading based on historic
 
 Feel free to customize the provided content to better fit the specifics of your implementation or to add/remove sections as needed!
 
-Test
