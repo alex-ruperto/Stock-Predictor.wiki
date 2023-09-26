@@ -41,4 +41,4 @@ After the backtest is complete, the strategy's performance, along with the techn
 
 This description provides a high-level overview of the `MLStrategy` and its integration with `backtrader`. It highlights the key components and the flow of the strategy from data fetching to visualization.
 
-`<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMhF-ilw=/?moveToViewport=-824,-647,2531,1244&embedId=759501304583" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>`
+![board-adorable-pickle](https://github.com/monstro-montra/TradingBot/assets/70246029/4ca7ff9d-929e-44f4-b854-92edf34334e1)
