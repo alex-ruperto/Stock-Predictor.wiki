@@ -1,7 +1,7 @@
 # MLStrategy Overview
 The `MLStrategy` is a trading strategy that integrates machine learning models into the `backtrader` framework. Instead of relying solely on traditional technical indicators to make buy or sell decisions, this strategy uses a trained machine learning model to predict the future movement of stock prices.
 
-# Key Components
+## Key Components
 
 ### Technical Indicators
 The strategy still uses traditional technical indicators as features for the machine learning model. These include:
