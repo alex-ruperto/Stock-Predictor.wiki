@@ -12,7 +12,7 @@ The strategy still uses traditional technical indicators as features for the mac
 - Stochastic Oscillator
 
 ### Machine Learning Model
-The strategy uses a `RandomForestClassifier` from `scikit-learn` as its predictive model. This model is trained on historical data to predict whether the stock price will go up or down the next day.
+The strategy uses a `Long-Short Term Memory` neural network model from `pytorch` as its predictive model. This model is trained on historical data to predict whether the stock price will go up or down the next day.
 
 ### Training the Model
 Before the backtest begins, the historical data is preprocessed to calculate the technical indicators and the target variable (whether the stock price goes up or down the next day). The data is then split into training and test sets, and the model is trained on the training set.
