@@ -1,13 +1,15 @@
 # MLStrategy Overview
 The `MLStrategy` is a trading strategy that integrates machine learning models into the `backtrader` framework. Instead of relying solely on traditional technical indicators to make buy or sell decisions, this strategy uses a trained machine learning model to predict the future movement of stock prices.
 
-## Key Components
+# Key Components
 
 ### Technical Indicators
 The strategy still uses traditional technical indicators as features for the machine learning model. These include:
 - Simple Moving Averages (SMA) with two different periods.
 - Relative Strength Index (RSI).
 - Moving Average Convergence Divergence (MACD) with its signal line.
+- Bollinger Bands
+- Stochastic Oscillator
 
 ### Machine Learning Model
 The strategy uses a `RandomForestClassifier` from `scikit-learn` as its predictive model. This model is trained on historical data to predict whether the stock price will go up or down the next day.
