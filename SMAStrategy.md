@@ -1,7 +1,7 @@
 # Simple Moving Average (SMA) Strategy
 
 ## Overview
-The Simple Moving Average (SMA) Strategy is one of the most widely recognized technical analysis tools. This strategy utilizes two SMA indicators, one with a shorter period and another with a longer period, to generate trading signals based on crossovers.
+The Simple Moving Average (SMA) Strategy is one of the most widely recognized technical analysis tools. This strategy utilizes two SMA indicators, one with a shorter period and another with a longer period, to generate trading signals based on crossovers. **Note: This is currently not being used.**
 
 ## Implementation and Libraries Used
 ### backtrader library
